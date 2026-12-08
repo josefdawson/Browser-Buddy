@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXK54PF5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inbox Sorter — Browser Buddy</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="update-log.css">
+  <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">🧭</span> Browser Buddy</a>
+    <div class="topbar-right">
+      <label class="jargon-toggle"><input type="checkbox" id="jargon-toggle"><span>Use everyday words</span></label>
+      <a class="settings-link" href="account.html">Account</a>
+      <a class="settings-link" href="settings.html">⚙️ Settings</a>
+      <span class="progress-chip" id="progress-chip">0 missions done</span>
+    </div>
+  </header>
+  <main class="scam-wrap">
+    <h1>Inbox Sorter 📬</h1>
+    <p class="muted">Read each email and decide: Keep, Reply, Delete, or Mark as Spam.</p>
+    <div class="game-hud">
+      <div class="game-stat"><div class="n" id="is-score">0</div><div class="l">Correct</div></div>
+      <div class="game-stat"><div class="n" id="is-round">1 / 10</div><div class="l">Email</div></div>
+      <div class="game-stat"><div class="n" id="is-streak">0</div><div class="l">Streak</div></div>
+    </div>
+    <div class="game-card" id="is-card">
+      <div class="email-msg" style="background:#f7f9fd;border:2px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px">
+        <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px">
+          <div><strong id="is-from"></strong> <span style="color:var(--muted);font-size:.85rem" id="is-addr"></span></div>
+          <span style="color:var(--muted);font-size:.85rem" id="is-time"></span>
+        </div>
+        <div style="font-weight:700;margin-bottom:6px" id="is-subject"></div>
+        <div style="color:#3f4d67;line-height:1.5" id="is-body"></div>
+      </div>
+      <div class="pp-actions" id="is-actions" style="flex-wrap:wrap">
+        <button class="btn" data-act="keep" style="background:#e8edff;color:#2b4fb8;border-color:#c5d1f5">📥 Keep</button>
+        <button class="btn" data-act="reply" style="background:#e8f7ef;color:#1f7a4d;border-color:#b7e0c7">↩️ Reply</button>
+        <button class="btn" data-act="delete" style="background:#fff7e0;color:#7a4a00;border-color:#f0d98a">🗑️ Delete</button>
+        <button class="btn" data-act="spam" style="background:#fdeaea;color:#c93a3a;border-color:#f5c2c2">⚠️ Spam</button>
+      </div>
+      <div class="id-quiz-feedback" id="is-feedback"></div>
+    </div>
+    <div class="game-over" id="is-over" style="display:none"></div>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="app.js"></script>
+  <script src="sound.js"></script>
+  <script src="update-log.js"></script>
+  <script src="hooks.js"></script>
+  <script src="content-drip.js"></script>
+  <script src="feedback.js"></script>
+  <script src="presence.js"></script>
+  <script src="inbox-sorter.js"></script>
+</body>
+</html>

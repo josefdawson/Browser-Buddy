@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "bb-update-log-dismissed";
+  const STORAGE_KEY = "bb-update-log-dismissed-v1.3";
 
   function isDismissed() {
     try { return localStorage.getItem(STORAGE_KEY) === "1"; } catch (e) { return false; }
@@ -26,24 +26,14 @@
       <div class="ul-modal">
         <button class="ul-close" id="ul-close" aria-label="Close">×</button>
         <h2>What's New in Browser Buddy</h2>
-        <div class="ul-version">Version 1.2 — Updated</div>
+        <div class="ul-version">Version 1.3 beta</div>
         <ul>
-          <li>📅 <strong>Daily Tech Challenge</strong> — one new scenario every day. Build your streak!</li>
-          <li>🏆 <strong>Trophy Room</strong> — track lifetime stats and earn 8 achievement badges.</li>
-          <li>📜 <strong>Certificate</strong> — earn a printable certificate when you finish 100%.</li>
-          <li>🔐 <strong>Account System</strong> — sign up, save data, and transfer progress between devices.</li>
-          <li>⚙️ <strong>Settings Page</strong> — themes (dark/retro/neon), custom cursors, sound/voice toggles.</li>
-          <li>🛡️ <strong>Admin Panel</strong> — manage bans, view live users, generate reward codes.</li>
-          <li>📧 <strong>Chat & Phone Apps</strong> — new pretend apps in the simulator with 6 new missions.</li>
-          <li>🧩 <strong>Click-Through Builder</strong> — create lessons from screenshots with export/import and templates.</li>
-          <li>🦠 <strong>Mystery Virus Clean-Up</strong> — a new broken computer every round with real apps and windows.</li>
-          <li>🌀 <strong>Roguelike Chaos Mode</strong> — endless waves with upgrades and curses.</li>
-          <li>🎲 <strong>Scam Generator</strong> — procedurally generated scam emails and pop-ups.</li>
-          <li>📞 <strong>Tech Support Career Mode</strong> — fix broken screens before patience runs out.</li>
-          <li>🎭 <strong>Reverse Mode</strong> — design tricky pages and watch a bot navigate them.</li>
-          <li>🐾 <strong>Browser Pet</strong> — adopt a pixel pet, feed and care for it.</li>
-          <li>🎉 <strong>Party Mode</strong> — 2-player pass-and-play speedrun battles.</li>
-          <li>🎨 <strong>100x Cooler UI</strong> — glassmorphism, gradients, animations, emoji font fixes.</li>
+          <li>📶 <strong>Wi-Fi Fixer</strong> — diagnose common Wi-Fi problems and pick the right fix.</li>
+          <li>🔐 <strong>Password Power-Up</strong> — learn what makes a password weak, okay, or strong.</li>
+          <li>📬 <strong>Inbox Sorter</strong> — practice deciding when to keep, reply, delete, or mark as spam.</li>
+          <li>🔗 <strong>Link Detective</strong> — inspect real URLs and spot suspicious traps.</li>
+          <li>📖 <strong>Story Mode Chapter 2</strong> — new interactive stories are now playable.</li>
+          <li>✨ <strong>UI polish</strong> — refreshed home look, smaller buttons, and cleaner icon dictionary.</li>
         </ul>
         <label class="ul-dontshow">
           <input type="checkbox" id="ul-dontshow">

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXK54PF5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wi-Fi Fixer — Browser Buddy</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="update-log.css">
+  <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">🧭</span> Browser Buddy</a>
+    <div class="topbar-right">
+      <label class="jargon-toggle"><input type="checkbox" id="jargon-toggle"><span>Use everyday words</span></label>
+      <a class="settings-link" href="account.html">Account</a>
+      <a class="settings-link" href="settings.html">⚙️ Settings</a>
+      <span class="progress-chip" id="progress-chip">0 missions done</span>
+    </div>
+  </header>
+  <main class="scam-wrap">
+    <h1>Wi-Fi Fixer 📶</h1>
+    <p class="muted">Something's wrong with the internet! Pick the best fix for each problem.</p>
+    <div class="game-hud">
+      <div class="game-stat"><div class="n" id="wf-score">0</div><div class="l">Fixed</div></div>
+      <div class="game-stat"><div class="n" id="wf-round">1 / 8</div><div class="l">Problem</div></div>
+      <div class="game-stat"><div class="n" id="wf-streak">0</div><div class="l">Streak</div></div>
+    </div>
+    <div class="game-card" id="wf-card">
+      <div id="wf-scene"></div>
+      <div class="im-options" id="wf-options" style="margin-top:14px"></div>
+      <div class="id-quiz-feedback" id="wf-feedback"></div>
+    </div>
+    <div class="game-over" id="wf-over" style="display:none"></div>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="app.js"></script>
+  <script src="sound.js"></script>
+  <script src="update-log.js"></script>
+  <script src="hooks.js"></script>
+  <script src="content-drip.js"></script>
+  <script src="feedback.js"></script>
+  <script src="presence.js"></script>
+  <script src="wifi-fixer.js"></script>
+</body>
+</html>

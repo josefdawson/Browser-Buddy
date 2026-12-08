@@ -86,3 +86,9 @@
 .sh-item.target { background: var(--good-bg); border: 2px solid var(--good); }
 .sh-breadcrumb { color: var(--muted); font-size: .85rem; margin-bottom: 10px; }
 .sh-goal { background: #f2f6ff; border: 1px solid #d3defa; border-radius: 10px; padding: 12px 14px; font-size: .95rem; margin-bottom: 12px; font-weight: 600; }
+
+/* Quiz feedback (used by minigames) */
+.id-quiz-feedback { margin-top: 12px; padding: 10px 12px; border-radius: 10px; font-weight: 600; font-size: .92rem; min-height: 20px; }
+.id-quiz-feedback.good { background: var(--good-bg, #e8f7ef); color: var(--good, #1f7a4d); border: 1px solid #b7e0c7; }
+.id-quiz-feedback.bad { background: var(--bad-bg, #fdeaea); color: var(--bad, #c93a3a); border: 1px solid #f5c2c2; }
+.id-quiz-feedback:empty { display: none; }

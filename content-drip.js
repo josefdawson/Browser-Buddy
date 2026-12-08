@@ -43,6 +43,10 @@
     { day: 33, title: "New: Roguelike Chaos", desc: "Endless waves with upgrades and curses.", link: "roguelike-chaos.html", icon: "🌀" },
     { day: 34, title: "New: Scam Generator", desc: "Procedurally generated scams.", link: "scam-generator.html", icon: "🎲" },
     { day: 35, title: "New: Mystery Virus", desc: "Fix a broken computer every round.", link: "mystery-virus.html", icon: "🦠" },
+    { day: 36, title: "New: Wi-Fi Fixer", desc: "Diagnose Wi-Fi problems and pick the right fix.", link: "wifi-fixer.html", icon: "📶" },
+    { day: 37, title: "New: Password Power-Up", desc: "Learn what makes a password strong.", link: "password-power.html", icon: "🔐" },
+    { day: 38, title: "New: Inbox Sorter", desc: "Keep, reply, delete, or mark as spam.", link: "inbox-sorter.html", icon: "📬" },
+    { day: 39, title: "New: Link Detective", desc: "Spot safe links and suspicious traps.", link: "link-detective.html", icon: "🔗" },
   ];
 
   function getVisitDay() {

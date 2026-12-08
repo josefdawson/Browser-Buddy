@@ -15,7 +15,7 @@
 .id-filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
 .id-filter {
   background: var(--surface); border: 2px solid var(--line); border-radius: 99px;
-  padding: 6px 14px; font-size: .9rem; font-weight: 600; font-family: inherit;
+  padding: 4px 10px; font-size: .8rem; font-weight: 600; font-family: inherit;
   color: var(--muted); cursor: pointer;
 }
 .id-filter.active { background: var(--primary); color: #fff; border-color: var(--primary); }

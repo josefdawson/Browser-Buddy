@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXK54PF5"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Link Detective — Browser Buddy</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="update-log.css">
+  <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">🧭</span> Browser Buddy</a>
+    <div class="topbar-right">
+      <label class="jargon-toggle"><input type="checkbox" id="jargon-toggle"><span>Use everyday words</span></label>
+      <a class="settings-link" href="account.html">Account</a>
+      <a class="settings-link" href="settings.html">⚙️ Settings</a>
+      <span class="progress-chip" id="progress-chip">0 missions done</span>
+    </div>
+  </header>
+  <main class="scam-wrap">
+    <h1>Link Detective 🔗</h1>
+    <p class="muted">Look closely at each link. Is it safe to click, or is it a trap?</p>
+    <div class="game-hud">
+      <div class="game-stat"><div class="n" id="ld-score">0</div><div class="l">Correct</div></div>
+      <div class="game-stat"><div class="n" id="ld-round">1 / 8</div><div class="l">Link</div></div>
+      <div class="game-stat"><div class="n" id="ld-streak">0</div><div class="l">Streak</div></div>
+    </div>
+    <div class="game-card" id="ld-card">
+      <div style="text-align:center;margin-bottom:14px">
+        <div style="font-size:.85rem;color:var(--muted);margin-bottom:6px" id="ld-context"></div>
+        <div style="background:#f0f4fc;border:2px solid var(--line);border-radius:12px;padding:18px">
+          <div style="font-size:.8rem;color:var(--muted);margin-bottom:6px">The link says:</div>
+          <div id="ld-text" style="font-size:1.2rem;font-weight:700;color:#2b4fb8;text-decoration:underline;margin-bottom:12px"></div>
+          <div style="font-size:.8rem;color:var(--muted);margin-bottom:6px">It actually goes to:</div>
+          <div id="ld-url" style="font-family:monospace;font-size:1rem;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px;word-break:break-all"></div>
+        </div>
+      </div>
+      <div class="pp-actions">
+        <button class="btn" id="ld-safe" style="background:#e8f7ef;color:#1f7a4d;border-color:#b7e0c7">✅ Safe</button>
+        <button class="btn" id="ld-trap" style="background:#fdeaea;color:#c93a3a;border-color:#f5c2c2">🚩 Trap</button>
+      </div>
+      <div class="id-quiz-feedback" id="ld-feedback"></div>
+    </div>
+    <div class="game-over" id="ld-over" style="display:none"></div>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="app.js"></script>
+  <script src="sound.js"></script>
+  <script src="update-log.js"></script>
+  <script src="hooks.js"></script>
+  <script src="content-drip.js"></script>
+  <script src="feedback.js"></script>
+  <script src="presence.js"></script>
+  <script src="link-detective.js"></script>
+</body>
+</html>

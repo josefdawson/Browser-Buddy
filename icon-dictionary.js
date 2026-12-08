@@ -9,9 +9,9 @@
 
   /* ---------- Icon data ---------- */
   const ICONS = [
-    { id: "menu", glyph: "☰", name: "Hamburger menu", cat: "general", desc: "Opens a list of options or pages.", where: "Top corner of apps and websites.", tip: "It usually hides extra features. Tap it when you can't find something." },
+    { id: "menu", glyph: "☰", name: "Hamburger menu", cat: "general", desc: "Opens a list of options or pages. This is one of the most common icons you'll see. It hides extra features and settings that don't fit on the main screen. Tap it when you can't find something you're looking for.", where: "Top corner of apps and websites, usually on the left side.", tip: "It usually hides extra features. Tap it when you can't find something. The three lines look like a hamburger, which is why people call it that." },
     { id: "more", glyph: "⋮", name: "Three dots (more)", cat: "general", desc: "Shows more actions for this item.", where: "Next to posts, emails, and files.", tip: "Think of it as 'what else can I do here?'" },
-    { id: "settings", glyph: "⚙️", name: "Settings / gear", cat: "settings", desc: "Opens settings to change how the app works.", where: "Top or bottom of most apps.", tip: "Look here to change text size, sounds, or privacy." },
+    { id: "settings", glyph: "⚙️", name: "Settings / gear", cat: "settings", desc: "Opens settings to change how the app works. This is where you can customize everything about the app — from how it looks to how it behaves. You can change text size, sounds, privacy options, and more.", where: "Top or bottom of most apps, sometimes in a menu.", tip: "Look here to change text size, sounds, privacy, or notifications. The gear shape represents machinery and configuration." },
     { id: "search", glyph: "🔍", name: "Search (magnifying glass)", cat: "general", desc: "Lets you type what you're looking for.", where: "Top of browsers, stores, and email.", tip: "Tap it, type a word, press Enter." },
     { id: "home", glyph: "🏠", name: "Home", cat: "general", desc: "Takes you back to the main page.", where: "Navigation bars.", tip: "Use it when you feel lost." },
     { id: "back", glyph: "←", name: "Back arrow", cat: "browser", desc: "Goes to the previous page.", where: "Top left of browsers.", tip: "It never deletes anything — it just moves back." },
